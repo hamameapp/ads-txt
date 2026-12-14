@@ -127,6 +127,14 @@
     .kv-item:last-child { border-bottom: 0; }
     .kv-key { font-weight: 800; color: var(--text); }
     .kv-value { color: var(--text-soft); }
+    .panel-dark .kv-key { color: #fff; }
+    .panel-dark .kv-value { color: #e2e8f0; min-width: 0; overflow-wrap: anywhere; }
+    .panel-dark .kv-value a {
+      color: #bfdbfe; text-decoration: underline; text-underline-offset: .2em;
+    }
+    .panel-dark .kv-value a:hover { color: #fff; }
+    .panel-dark .kv-value a:focus-visible { outline: 2px solid #bfdbfe; outline-offset: 3px; }
+    .panel-dark .kv-item:not(:last-child) { border-bottom-color: #64748b; }
     .notice {
       padding: 18px 20px; border-radius: 18px; background: rgba(37,99,235,0.07);
       border: 1px solid rgba(37,99,235,0.12); color: var(--text-soft);
@@ -220,8 +228,8 @@
           <div class="kv">
             <div class="kv-item"><div class="kv-key">運営名</div><div class="kv-value">HamameApp</div></div>
             <div class="kv-item"><div class="kv-key">連絡先</div><div class="kv-value"><a href="mailto:hamameapp@gmail.com">hamameapp@gmail.com</a></div></div>
-            <div class="kv-item"><div class="kv-key">更新履歴</div><div class="kv-value">2025-08-18：ウェブサイト構成を整備（プライバシー／サポート／運営者情報を公開）</div></div>
-            <div class="kv-item"><div class="kv-key">最終更新日</div><div class="kv-value">2025-08-18</div></div>
+            <div class="kv-item"><div class="kv-key">更新履歴</div><div class="kv-value">2025-08-18：ウェブサイト構成を整備（プライバシー／サポート／運営者情報を公開）<br>2026-12-14：アプリ一覧と基本情報の表示を更新</div></div>
+            <div class="kv-item"><div class="kv-key">最終更新日</div><div class="kv-value">2026-12-14</div></div>
           </div>
         </aside>
       </div>
